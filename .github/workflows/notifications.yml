@@ -1,6 +1,20 @@
 name: Send notifications
 
-on: [release, issues, issue_comment, watch, pull_request_target, pull_request_review_comment]
+on:
+  release:
+    types: [published]
+  issues:
+    types: [opened, closed]
+  issue_comment:
+    types: [created]
+  watch:
+    types: [started]
+  pull_request_target:
+    types: [opened]
+  pull_request_review_comment:
+    types: [created]
+
+permissions: {}
 
 jobs:
   notification:
