@@ -26,7 +26,6 @@ test.describe('Backend Form Editor', () => {
       '.formeditor-element[data-element-identifier-path="captcha_test/page-1/captcha-1"]'
     );
     await expect(captchaElement).toBeVisible();
-    // v13 renders one captcha icon, v14 renders more than one inside the element — assert at least one.
-    await expect(captchaElement.locator('.icon-t3-form-captcha-element').first()).toBeVisible();
+    await expect(captchaElement.locator('.icon-t3-form-captcha-element')).toHaveCount(1);
   });
 });
