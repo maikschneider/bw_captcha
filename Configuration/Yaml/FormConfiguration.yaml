@@ -5,11 +5,6 @@ TYPO3:
       prototypes:
         standard:
           formEditor:
-            dynamicJavaScriptModules:
-              additionalViewModelModules:
-                1623227656: '@blueways/bw-captcha/Backend/FormEditor/CaptchaViewModel.js'
-            formEditorPartials:
-              FormElement-Captcha: 'Stage/SimpleTemplate'
             translationFiles:
               20: 'EXT:bw_captcha/Resources/Private/Language/locallang.xlf'
 
